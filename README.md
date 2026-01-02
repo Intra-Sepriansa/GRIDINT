@@ -99,20 +99,7 @@ flowchart LR
 
 ## Arsitektur Monorepo
 
-Monorepo memisahkan UI dan API agar scalable dan mudah dideploy.
 
-```mermaid
-flowchart LR
-  Web[apps/web] --> API[apps/api]
-  API --> Prisma[Prisma ORM]
-  Prisma --> SQLite[SQLite]
-```
-
-```mermaid
-flowchart LR
-  Canvas[Render kanvas] --> ExportAPI[/api/exports]
-  ExportAPI --> Files[File output di apps/api/exports]
-```
 
 ## Tumpukan Teknologi
 
